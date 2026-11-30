@@ -1,0 +1,5 @@
+# One dataset per line. Optional ":LABEL" = minority label for that file.
+# Use with:  run.bat @datasets_list_example.txt
+datasets/abalone.csv:1
+datasets/synthetic_a.csv:pos
+datasets/synthetic_b.csv

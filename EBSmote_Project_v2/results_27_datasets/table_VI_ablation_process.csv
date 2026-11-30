@@ -1,0 +1,16 @@
+panel,metric,method,DT,SVM,ANN,Average
+A,TypeI,ebsmote-select,56.611,63.457,65.025,61.698
+A,TypeI,ebsmote-generate,49.744,56.374,58.37,54.829
+A,TypeI,ebsmote,49.926,55.148,61.285,55.453
+B,TypeII,ebsmote-select,94.149,92.724,92.167,93.014
+B,TypeII,ebsmote-generate,96.968,96.753,96.562,96.761
+B,TypeII,ebsmote,97.124,95.842,96.011,96.325
+C,Precision,ebsmote-select,47.468,41.206,45.017,44.564
+C,Precision,ebsmote-generate,51.395,51.365,54.591,52.45
+C,Precision,ebsmote,50.282,44.522,52.7,49.168
+D,AUPRC,ebsmote-select,43.125,50.135,52.96,48.74
+D,AUPRC,ebsmote-generate,42.483,55.738,57.338,51.853
+D,AUPRC,ebsmote,43.622,51.904,57.306,50.944
+E,AUROC,ebsmote-select,80.845,85.79,86.838,84.491
+E,AUROC,ebsmote-generate,77.9,87.845,88.246,84.663
+E,AUROC,ebsmote,81.371,87.057,88.526,85.651

@@ -1,0 +1,8 @@
+Parameter,Meaning,Search space in the paper,Default of this program
+"m_alpha, m_beta",Number of nearest neighbors to select border minority and majority samples (Algorithm 1),5,5
+lambda,Threshold that controls the selection of border samples,"{2, 3, 4}",3
+r,Ratio between minority and majority samples after resampling,"{0.6, 0.8, 1, 1.2, 1.4}",1.0
+Expand_alpha,Expand degree of the minority class during generation,0.1 ... 0.9 (step 0.1),0.3
+Expand_beta,Expand degree of the majority class during generation,0.1 ... 0.9 (step 0.1),0.3
+"v_alpha, v_beta",Number of nearest neighbors used to select opposite-class samples,5,5
+"w_alpha, w_beta",Number of nearest neighbors used to select same-class samples,5,5

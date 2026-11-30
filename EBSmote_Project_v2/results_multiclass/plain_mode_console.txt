@@ -1,0 +1,21 @@
+
+glass: 214 samples, 6 classes | m=5 lambda=3.0 r=1.0 ExpandMinor=0.3 ExpandMajor=0.3
+  class           size    safe  border outlier  synthetic   after
+  2                 76      38      37       1         37     113
+  1                 70      36      33       1         43     113
+  7                 29      22       3       4         84     113
+  3                 17       0      11       6         96     113
+  5                 13       4       8       1        100     113
+  6                  9       0       8       1        104     113
+  written to /home/claude/final/EBSmote_Project_v2/results_multiclass/plain_mode/glass
+
+ecoli6: 332 samples, 6 classes | m=5 lambda=3.0 r=1.0 ExpandMinor=0.3 ExpandMajor=0.3
+  class           size    safe  border outlier  synthetic   after
+  cp               143     138       4       1          4     147
+  im                77      48      25       4         70     147
+  pp                52      40       8       4         95     147
+  imU               35      10      22       3        112     147
+  om                20      14       3       3        127     147
+  omL                5       5       0       0        142     147
+  note: class 5: no border sample, using 5 other samples; 
+  written to /home/claude/final/EBSmote_Project_v2/results_multiclass/plain_mode/ecoli6

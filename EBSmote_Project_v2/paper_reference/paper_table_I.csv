@@ -1,0 +1,12 @@
+smote_variant,weakness1_less_informative_samples,weakness2_noisy_samples,weakness3_dense_samples,weakness4_external_area_ignored
+Smote,0,0,0,0
+Borderline-Smote1,1,1,0,0
+Borderline-Smote2,1,1,0,1
+SVM-Smote,1,1,0,1
+Adasyn,1,1,0,0
+Kmeans-Smote,0,1,0,0
+Geometric Smote,0,1,1,0
+RCSmote,1,1,0,0
+CHSmote,1,1,1,0
+GB-Smote,1,1,0,0
+EB-Smote (proposed),1,1,1,1

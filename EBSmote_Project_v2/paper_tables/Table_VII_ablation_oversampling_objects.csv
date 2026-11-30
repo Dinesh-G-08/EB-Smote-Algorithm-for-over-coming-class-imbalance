@@ -1,0 +1,16 @@
+Metrics,Over-sample methods,DT,SVM,ANN,Average
+Type I accuracy (or Recall) (%),EB-Smote (-majority sampling),50.33,55.92,60.85,55.7
+Type I accuracy (or Recall) (%),EB-Smote (-minority sampling),40.18,37.37,47.75,41.77
+Type I accuracy (or Recall) (%),EB-Smote,49.93,55.15,61.28,55.45
+Type II accuracy (%),EB-Smote (-majority sampling),96.81,96.33,96.11,96.42
+Type II accuracy (%),EB-Smote (-minority sampling),98.8,99.6,99.01,99.14
+Type II accuracy (%),EB-Smote,97.12,95.84,96.01,96.32
+Precision (%),EB-Smote (-majority sampling),48.49,48.79,52.28,49.85
+Precision (%),EB-Smote (-minority sampling),52.9,53.62,60.87,55.8
+Precision (%),EB-Smote,50.28,44.52,52.7,49.17
+PRAUC (%),EB-Smote (-majority sampling),43.16,53.48,57.24,51.29
+PRAUC (%),EB-Smote (-minority sampling),45.18,58.06,59.74,54.32
+PRAUC (%),EB-Smote,43.62,51.9,57.31,50.94
+AUROC (%),EB-Smote (-majority sampling),80.83,87.66,87.74,85.41
+AUROC (%),EB-Smote (-minority sampling),82.3,87.51,89.45,86.42
+AUROC (%),EB-Smote,81.37,87.06,88.53,85.65

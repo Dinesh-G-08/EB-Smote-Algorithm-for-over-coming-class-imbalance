@@ -1,0 +1,11 @@
+Oversampling Method,DT,SVM,ANN,Average
+No sampling,7.57,8.28,8.2,8.02
+Random over-sampling,5.18,3.39,3.85,4.14
+Smote,3.98,4.07,4.35,4.14
+Adasyn,4.02,3.8,4.33,4.05
+Borderline1-Smote,5.52,4.93,5.83,5.43
+Borderline2-Smote,6.37,5.17,4.56,5.36
+SVM-Smote,3.63,4.06,4.24,3.98
+TVAE,5.22,6.63,6,5.95
+CTGAN,7.33,7.94,8.09,7.79
+EB-Smote,2.47,1.41,1.55,1.81

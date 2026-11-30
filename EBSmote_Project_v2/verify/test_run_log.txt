@@ -1,0 +1,60 @@
+2152 test cases compared with scikit-learn 1.8.0
+  Type I (recall)              max |difference| = 4.95e-13
+  Type II (specificity)        max |difference| = 4.98e-13
+  Precision                    max |difference| = 4.99e-13
+  AUROC                        max |difference| = 5.00e-13
+  AUPRC (average precision)    max |difference| = 5.00e-13
+RESULT: ALL METRICS AGREE WITH SCIKIT-LEARN
+
+900 multiclass test cases (3-8 classes, ties, saturated scores) compared with scikit-learn 1.8.0
+  Macro Type I (recall)          max |difference| = 4.99e-13
+  Macro Type II (specificity)    max |difference| = 4.99e-13
+  Macro precision                max |difference| = 4.99e-13
+  Macro F1                       max |difference| = 4.99e-13
+  G-mean                         max |difference| = 4.99e-13
+  Macro AUPRC                    max |difference| = 4.99e-13
+  Macro AUROC                    max |difference| = 4.98e-13
+  Accuracy                       max |difference| = 4.98e-13
+  Per-class recall               max |difference| = 4.96e-13
+RESULT: ALL MULTICLASS METRICS AGREE WITH SCIKIT-LEARN
+
+4800 test rows over 60 random trees: identical class-probability vectors in 4760 rows (99.17 %) vs the best-matching of 8 sklearn tie-breaking seeds
+trees with < 90 % identical rows: 0
+RESULT: TREE AGREES WITH SCIKIT-LEARN
+
+PASS glass: border sets equal the independent computation (99 border samples)
+PASS glass: all minority classes reach exactly 113 samples (largest class 76 + 37 generated)
+PASS glass: all 464 synthetic samples are convex combinations of 2 same-class + 1 other-class border samples (464/464)
+PASS ecoli6: border sets equal the independent computation (62 border samples)
+PASS ecoli6: all minority classes reach exactly 147 samples (largest class 143 + 4 generated)
+PASS ecoli6: all 550 synthetic samples are convex combinations of 2 same-class + 1 other-class border samples (550/550)
+PASS K=2: MC border sets = binary Algorithm 1 sets (42 minority, 38 majority)
+
+ALL CHECKS PASSED
+
+
+27 of 27 data set files identical to the paper's Table III
+
+PASS 27 data sets in the results
+PASS Table III (features, samples, majority, minority) equals the paper's Table III for all 27 data sets
+PASS imbalance ratio = majority / minority in every row
+PASS every (data set, method, classifier) has the same number of splits  (3 splits x 1 oversampling seed(s))
+PASS TypeI between 0 and 100 in every row
+PASS TypeII between 0 and 100 in every row
+PASS Precision between 0 and 100 in every row
+PASS AUPRC between 0 and 100 in every row
+PASS AUROC between 0 and 100 in every row
+PASS no missing metric values
+PASS Type I x (test minority) and Type II x (test majority) are whole numbers up to the 4-decimal rounding (confusion-matrix counts)  (excess deviation 0.00e+00)
+PASS Precision equals TP/(TP+FP) rebuilt from Type I, Type II and the test-set sizes in every row  (max difference 0.00005 over 3402 rows)
+PASS synthetic samples were added for every oversampling method (and none for "none")
+INFO rows with AUROC < 50 %: 40 of 3402 (1.2 %), datasets: abalone_19, libras_move, oil, ozone_level, solar_flare_m0, yeast_me2, yeast_ml8
+PASS all_datasets_summary means = recomputed means
+PASS all_datasets_summary standard deviations = recomputed (n-1)
+PASS table_mean_performance = recomputed averages over the 27 data sets  (max diff 0.00049)
+PASS Table IV average ranks (per classifier) reproduced independently  (max diff 0.00048)
+PASS Table IV "Average" column = mean of DT, SVM, ANN
+PASS Table V: R+ and R- reproduced with SciPy  (max diff 0)
+PASS Table V: p-values reproduced with SciPy (normal approximation, continuity correction)  (max diff 0.00004)
+
+20 checks passed, 0 failed -> results_27_datasets/verification_report.csv

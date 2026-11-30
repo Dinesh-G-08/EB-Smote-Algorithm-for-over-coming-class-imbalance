@@ -1,0 +1,22 @@
+status,check,detail
+PASS,27 data sets in the results,
+PASS,"Table III (features, samples, majority, minority) equals the paper's Table III for all 27 data sets",
+PASS,imbalance ratio = majority / minority in every row,
+PASS,"every (data set, method, classifier) has the same number of splits",(3 splits x 1 oversampling seed(s))
+PASS,TypeI between 0 and 100 in every row,
+PASS,TypeII between 0 and 100 in every row,
+PASS,Precision between 0 and 100 in every row,
+PASS,AUPRC between 0 and 100 in every row,
+PASS,AUROC between 0 and 100 in every row,
+PASS,no missing metric values,
+PASS,Type I x (test minority) and Type II x (test majority) are whole numbers up to the 4-decimal rounding (confusion-matrix counts),(excess deviation 0.00e+00)
+PASS,"Precision equals TP/(TP+FP) rebuilt from Type I, Type II and the test-set sizes in every row",(max difference 0.00005 over 3402 rows)
+PASS,"synthetic samples were added for every oversampling method (and none for ""none"")",
+INFO,rows with AUROC < 50 %,"40 of 3402 (1.2 %), datasets: abalone_19, libras_move, oil, ozone_level, solar_flare_m0, yeast_me2, yeast_ml8"
+PASS,all_datasets_summary means = recomputed means,
+PASS,all_datasets_summary standard deviations = recomputed (n-1),
+PASS,table_mean_performance = recomputed averages over the 27 data sets,(max diff 0.00049)
+PASS,Table IV average ranks (per classifier) reproduced independently,(max diff 0.00048)
+PASS,"Table IV ""Average"" column = mean of DT, SVM, ANN",
+PASS,Table V: R+ and R- reproduced with SciPy,(max diff 0)
+PASS,"Table V: p-values reproduced with SciPy (normal approximation, continuity correction)",(max diff 0.00004)

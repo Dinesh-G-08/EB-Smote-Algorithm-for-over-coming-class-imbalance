@@ -1,0 +1,10 @@
+Compared methods,PRAUC R+,PRAUC R-,PRAUC p-value,AUROC R+,AUROC R-,AUROC p-value,PRAUC outcome (p<0.05),AUROC outcome (p<0.05)
+EB-Smote vs. No sampling,772,2309,0.0001*,800,2281,0.0002*,other method significantly better,other method significantly better
+EB-Smote vs. Random over-sampling,1685,1636,0.9100,2026,1295,0.0857,no significant difference,no significant difference
+EB-Smote vs. Smote,1513,1808,0.4889,1761,1560,0.6378,no significant difference,no significant difference
+EB-Smote vs. Adasyn,1760,1561,0.6411,1632,1689,0.8951,no significant difference,no significant difference
+EB-Smote vs. Borderline1-Smote,1334,1987,0.1248,1594,1727,0.7560,no significant difference,no significant difference
+EB-Smote vs. Borderline2-Smote,1627,1694,0.8765,1867,1454,0.3321,no significant difference,no significant difference
+EB-Smote vs. SVM-Smote,1059,2262,0.0047*,1443,1878,0.3069,other method significantly better,no significant difference
+EB-Smote vs. TVAE,1185,2136,0.0253*,1189,2132,0.0266*,other method significantly better,other method significantly better
+EB-Smote vs. CTGAN,1133,2188,0.0131*,1191,2130,0.0272*,other method significantly better,other method significantly better

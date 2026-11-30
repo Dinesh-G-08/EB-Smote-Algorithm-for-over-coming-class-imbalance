@@ -1,0 +1,10 @@
+comparison,n_pairs,PRAUC_Rplus,PRAUC_Rminus,PRAUC_p,PRAUC_significant,AUROC_Rplus,AUROC_Rminus,AUROC_p,AUROC_significant
+ebsmote vs none,81,772,2309,0.0001,yes,800,2281,0.0002,yes
+ebsmote vs ros,81,1685,1636,0.91,no,2026,1295,0.0857,no
+ebsmote vs smote,81,1513,1808,0.4889,no,1761,1560,0.6378,no
+ebsmote vs adasyn,81,1760,1561,0.6411,no,1632,1689,0.8951,no
+ebsmote vs borderline1,81,1334,1987,0.1248,no,1594,1727,0.756,no
+ebsmote vs borderline2,81,1627,1694,0.8765,no,1867,1454,0.3321,no
+ebsmote vs svmsmote,81,1059,2262,0.0047,yes,1443,1878,0.3069,no
+ebsmote vs tvae,81,1185,2136,0.0253,yes,1189,2132,0.0266,yes
+ebsmote vs ctgan,81,1133,2188,0.0131,yes,1191,2130,0.0272,yes

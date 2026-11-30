@@ -1,0 +1,10 @@
+other_method,paper_AUPRC_R+,paper_AUPRC_R-,paper_AUPRC_p,yours_AUPRC_R+,yours_AUPRC_R-,yours_AUPRC_p,paper_AUROC_R+,paper_AUROC_R-,paper_AUROC_p,yours_AUROC_R+,yours_AUROC_R-,yours_AUROC_p,yours_AUROC_direction,yours_AUROC_significance
+none,2363,958,<0.0001,772.0,2309.0,0.0001,2619,702,<0.0001,800.0,2281.0,0.0002,other better,significant
+ros,2543,778,<0.0001,1685.0,1636.0,0.91,2692,629,<0.0001,2026.0,1295.0,0.0857,EB better,not significant
+smote,2653,668,<0.0001,1513.0,1808.0,0.4889,2648,673,<0.0001,1761.0,1560.0,0.6378,EB better,not significant
+adasyn,2891,430,<0.0001,1760.0,1561.0,0.6411,2910,411,<0.0001,1632.0,1689.0,0.8951,other better,not significant
+borderline1,2854,467,<0.0001,1334.0,1987.0,0.1248,3017,304,<0.0001,1594.0,1727.0,0.756,other better,not significant
+borderline2,3046,275,<0.0001,1627.0,1694.0,0.8765,3063,258,<0.0001,1867.0,1454.0,0.3321,EB better,not significant
+svmsmote,2532,789,<0.0001,1059.0,2262.0,0.0047,2618,703,<0.0001,1443.0,1878.0,0.3069,other better,not significant
+tvae,2746,575,<0.0001,1185.0,2136.0,0.0253,2341,980,0.0014,1189.0,2132.0,0.0266,other better,significant
+ctgan,3016,305,<0.0001,1133.0,2188.0,0.0131,2315,1006,0.0021,1191.0,2130.0,0.0272,other better,significant

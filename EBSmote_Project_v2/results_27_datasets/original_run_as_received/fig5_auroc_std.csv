@@ -1,0 +1,11 @@
+method,mean_AUROC_pct,mean_std_over_oversampling_seeds,n_groups_with_2plus_seeds
+none,86.633,NA (use --os-seeds 2 or more),0
+ros,83.380,NA (use --os-seeds 2 or more),0
+smote,84.915,NA (use --os-seeds 2 or more),0
+adasyn,85.119,NA (use --os-seeds 2 or more),0
+borderline1,85.187,NA (use --os-seeds 2 or more),0
+borderline2,84.393,NA (use --os-seeds 2 or more),0
+svmsmote,85.318,NA (use --os-seeds 2 or more),0
+tvae,86.174,NA (use --os-seeds 2 or more),0
+ctgan,86.233,NA (use --os-seeds 2 or more),0
+ebsmote,85.651,NA (use --os-seeds 2 or more),0

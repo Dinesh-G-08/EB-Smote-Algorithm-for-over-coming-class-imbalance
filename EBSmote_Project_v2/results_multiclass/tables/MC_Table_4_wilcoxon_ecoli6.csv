@@ -1,0 +1,9 @@
+comparison,n_pairs,MacroTypeI_Rplus,MacroTypeI_Rminus,MacroTypeI_p,MacroTypeI_significant,GMean_Rplus,GMean_Rminus,GMean_p,GMean_significant,MacroAUPRC_Rplus,MacroAUPRC_Rminus,MacroAUPRC_p,MacroAUPRC_significant,MacroAUROC_Rplus,MacroAUROC_Rminus,MacroAUROC_p,MacroAUROC_significant
+mc-ebsmote vs none,30,346.0,60.0,0.0006,yes,330.0,48.0,0.0003,yes,304.0,161.0,0.1460,no,285.0,180.0,0.2894,no
+mc-ebsmote vs ros,30,331.5,103.5,0.0123,yes,328.0,107.0,0.0157,yes,330.0,135.0,0.0449,yes,371.0,94.0,0.0035,yes
+mc-ebsmote vs smote,30,283.0,182.0,0.3061,no,277.5,187.5,0.3626,no,333.0,132.0,0.0384,yes,291.0,174.0,0.2367,no
+mc-ebsmote vs adasyn,30,399.0,66.0,0.0003,yes,400.0,65.0,0.0003,yes,377.0,88.0,0.0022,yes,342.0,123.0,0.0234,yes
+mc-ebsmote vs borderline1,30,289.5,175.5,0.2470,no,298.0,167.0,0.1840,no,334.0,131.0,0.0364,yes,299.0,166.0,0.1772,no
+mc-ebsmote vs borderline2,30,304.0,161.0,0.1446,no,305.5,129.5,0.0570,no,253.0,212.0,0.6850,no,210.0,255.0,0.6554,no
+mc-ebsmote vs svmsmote,30,194.5,211.5,0.8536,no,171.0,180.0,0.9205,no,172.0,293.0,0.2206,no,214.0,251.0,0.7151,no
+mc-ebsmote vs ebsmote-ovr,30,246.0,132.0,0.1775,no,230.0,121.0,0.1731,no,278.0,187.0,0.3599,no,250.0,215.0,0.7303,no

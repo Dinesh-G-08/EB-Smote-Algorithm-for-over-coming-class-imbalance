@@ -1,0 +1,12 @@
+Smote variant,Weakness 1: Less-informative samples,Weakness 2: Noisy samples,Weakness 3: Dense samples,Weakness 4: External area ignored
+Smote,cannot overcome,cannot overcome,cannot overcome,cannot overcome
+Borderline-Smote1,can overcome,can overcome,cannot overcome,cannot overcome
+Borderline-Smote2,can overcome,can overcome,cannot overcome,can overcome
+SVM-Smote,can overcome,can overcome,cannot overcome,can overcome
+Adasyn,can overcome,can overcome,cannot overcome,cannot overcome
+Kmeans-Smote,cannot overcome,can overcome,cannot overcome,cannot overcome
+Geometric Smote,cannot overcome,can overcome,can overcome,cannot overcome
+RCSmote,can overcome,can overcome,cannot overcome,cannot overcome
+CHSmote,can overcome,can overcome,can overcome,cannot overcome
+GB-Smote,can overcome,can overcome,cannot overcome,cannot overcome
+EB-Smote (proposed),can overcome,can overcome,can overcome,can overcome

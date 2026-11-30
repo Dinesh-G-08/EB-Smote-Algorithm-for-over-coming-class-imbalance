@@ -1,0 +1,16 @@
+metric,method,paper_DT,paper_SVM,paper_ANN,paper_Average,yours_DT,yours_SVM,yours_ANN,yours_Average,yours_minus_paper_Average
+TypeI,ebsmote-minority-only,59.53,61.02,74.52,65.02,50.33,55.92,60.85,55.7,-9.32
+TypeI,ebsmote-majority-only,52.27,22.02,35.5,36.6,40.18,37.37,47.75,41.77,5.17
+TypeI,ebsmote,63.86,70.17,81.91,71.98,49.93,55.15,61.28,55.45,-16.53
+TypeII,ebsmote-minority-only,94.13,92.22,88.21,91.52,96.81,96.33,96.11,96.42,4.9
+TypeII,ebsmote-majority-only,97.13,98.86,99.09,98.36,98.8,99.6,99.01,99.14,0.78
+TypeII,ebsmote,95.84,97.16,92.63,95.21,97.12,95.84,96.01,96.32,1.12
+Precision,ebsmote-minority-only,44.0,39.93,40.13,41.35,48.49,48.79,52.28,49.85,8.5
+Precision,ebsmote-majority-only,53.02,47.87,50.61,50.5,52.9,53.62,60.87,55.8,5.3
+Precision,ebsmote,51.11,52.39,49.36,50.95,50.28,44.52,52.7,49.17,-1.78
+AUPRC,ebsmote-minority-only,39.23,52.28,51.39,47.63,43.16,53.48,57.24,51.29,3.66
+AUPRC,ebsmote-majority-only,35.23,50.7,51.24,45.72,45.18,58.06,59.74,54.32,8.61
+AUPRC,ebsmote,40.35,55.77,58.79,51.64,43.62,51.9,57.31,50.94,-0.7
+AUROC,ebsmote-minority-only,76.9,87.77,86.94,83.87,80.83,87.66,87.74,85.41,1.54
+AUROC,ebsmote-majority-only,74.73,86.15,84.73,81.87,82.3,87.51,89.45,86.42,4.55
+AUROC,ebsmote,78.66,89.17,89.11,85.65,81.37,87.06,88.53,85.65,0.0

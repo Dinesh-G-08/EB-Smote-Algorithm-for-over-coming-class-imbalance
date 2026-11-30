@@ -1,0 +1,12 @@
+dataset,features,samples,majority,minority,imbalance_ratio
+overlap_010,2,1000,900,100,9.00
+overlap_020,2,1000,900,100,9.00
+overlap_030,2,1000,900,100,9.00
+overlap_040,2,1000,900,100,9.00
+overlap_050,2,1000,900,100,9.00
+overlap_050,2,1000,900,100,9.00
+overlap_060,2,1000,900,100,9.00
+overlap_070,2,1000,900,100,9.00
+overlap_080,2,1000,900,100,9.00
+overlap_090,2,1000,900,100,9.00
+overlap_100,2,1000,900,100,9.00
